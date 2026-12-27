@@ -1,0 +1,6 @@
+{
+  "name": "Star Projeto",
+  "description": "MMO espacial estilo DarkOrbit com combate em tempo real, modo idle de auto-caça, árvore de habilidades, munições táticas, missões e naves customizáveis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

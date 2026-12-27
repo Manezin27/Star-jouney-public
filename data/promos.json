@@ -1,0 +1,32 @@
+[
+  {
+    "code": "BEMVINDO",
+    "label": "Pacote Inicial de Boas-Vindas",
+    "active": true,
+    "rewardCoins": 3000,
+    "rewardStars": 25,
+    "rewardX2": 120,
+    "rewardX3": 10,
+    "rewardMissiles": 20,
+    "rewardSkillPoints": 0,
+    "maxUses": 0,
+    "usedCount": 1,
+    "expiresAt": 0,
+    "createdAt": 1798411543603
+  },
+  {
+    "code": "FESTIVAL",
+    "label": "Evento Festivo de Lançamento",
+    "active": true,
+    "rewardCoins": 6000,
+    "rewardStars": 50,
+    "rewardX2": 150,
+    "rewardX3": 25,
+    "rewardMissiles": 30,
+    "rewardSkillPoints": 1,
+    "maxUses": 500,
+    "usedCount": 1,
+    "expiresAt": 0,
+    "createdAt": 1798411543603
+  }
+]
